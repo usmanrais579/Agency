@@ -1,0 +1,8 @@
+{
+  "name": "AgencyPro - Digital Marketing CRM",
+  "description": "Professional web-based management system for a Digital Marketing Agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
